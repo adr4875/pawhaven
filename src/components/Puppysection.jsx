@@ -1,6 +1,6 @@
 import { useState } from "react";
-import puppies from "../data/puppies";
-import PuppyCard from "./PuppyCard";
+import puppies from "../data/Puppies";
+import PuppyCard from "./Puppycard";
 import business from "../config/business";
 
 function PuppySection() {
